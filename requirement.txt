@@ -1,0 +1,14 @@
+# Needed to run the app (app.py)
+streamlit==1.69.0
+pandas==3.1.2
+numpy==2.6.0
+scikit-learn==1.8.0   # must match the version that saved the model
+xgboost==3.4.1        # must match the version that saved the model
+joblib==1.6.0
+
+# Needed only to run the notebooks
+matplotlib
+seaborn
+statsmodels
+optuna
+jupyter
