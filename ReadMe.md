@@ -52,7 +52,7 @@ By permutation importance, `Distance_x_Traffic` and `Road_Distance_km` matter mo
 
 ## Getting started
 
-Python 3.13 is recommended (used for the notebooks).
+Python 3.13 is recommended.
 
 ```bash
 git clone https://github.com/rupeshkumarp/DoorDash-Delivery-Time-Prediction.git
